@@ -2,6 +2,7 @@
 ______________________________________________________
 
 ### _LibrarySystem is still a `work in progress`_
+### _Some of the text is in `Danish`_
 
 # About
 LibrarySystem is as the name indicates, a library system, that connects a clientside blazor server app, to an SQL database.
