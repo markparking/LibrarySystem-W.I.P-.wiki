@@ -6,5 +6,6 @@
 
 
 ### Class Diagram
-![Blank diagram (1)](https://user-images.githubusercontent.com/108267077/234845292-11523c5a-5963-446a-a105-7a98a3f76428.png)
+![Blank diagram (2)](https://user-images.githubusercontent.com/108267077/234845656-0cf2bf72-ed96-4155-9f88-a8d4dbedb167.png)
+
 
